@@ -1,4 +1,4 @@
-# [Project Name] - Responsive Landing Page
+# Responsive Landing Page
 
 A sleek and modern responsive landing page built purely with **HTML**, **CSS**, and **JavaScript**. This project demonstrates a focus on **clean design**, **cross-browser compatibility**, and a **mobile-first** approach.
 
