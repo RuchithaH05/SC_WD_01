@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmic Gardens: A Floral Tapestry</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: sans-serif;
+            color: #0D0A13; /* Dark text for sections */
+            background-color: #F8F8FF; /* Light background for sections (was dark, changed for contrast) */
+            scroll-behavior: smooth;
+            padding-top: 70px; 
+        }
+
+        .page-section {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            text-align: center;
+            /* Using a dark gradient line for contrast on the light background */
+            border-bottom: 1px solid rgba(13, 10, 19, 0.2); 
+            background-color: #F8F8FF;
+        }
+        
+        /* Set initial content text color for visibility on a white page background */
+        .page-section h1, .page-section h2, .page-section p {
+            color: #0D0A13; 
+        }
+
+        #mainNav {
+            position: fixed; /* Ensures the menu is fixed */
+            top: 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 15px 50px;
+            z-index: 1000; 
+            background-color: transparent;
+            transition: background-color 0.3s ease, padding 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .logo {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #F8F8FF; /* White logo initially on dark background */
+            transition: color 0.3s ease;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-links li a {
+            text-decoration: none;
+            color: #E6E6FA; /* Light link text initially */
+            padding: 10px 15px;
+            display: block;
+            font-weight: 500;
+            transition: color 0.3s ease, background-color 0.3s ease, border-radius 0.3s ease;
+        }
+
+        .nav-links li a:hover {
+            color: #F8F8FF; /* White text on hover */
+            background-color: #8A2BE2; /* Amethyst background on hover */
+            border-radius: 5px;
+        }
+
+        .scrolled {
+            background-color: #FFFFFF; /* Menu becomes WHITE when scrolled */
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            padding: 10px 50px;
+        }
+        
+        /* Change text to dark color when menu is white */
+        .scrolled .logo {
+            color: #0D0A13; /* Dark text */
+        }
+
+        .scrolled .nav-links li a {
+            color: #0D0A13; /* Dark text */
+        }
+        
+        /* Keep hover effect distinct on the white background */
+        .scrolled .nav-links li a:hover {
+            color: #F8F8FF; /* White text on hover */
+            background-color: #8A2BE2; /* Amethyst background on hover */
+        }
+    </style>
+</head>
+<body>
+
+    <nav id="mainNav">
+        <div class="logo">Cosmic Gardens</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#nebulae">Nebulae Blooms</a></li>
+            <li><a href="#galaxies">Galactic Pollen</a></li>
+            <li><a href="#stardust">Stardust Seeds</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="page-section">
+        <h1>Welcome to the Cosmic Gardens</h1>
+        <p>The universe unfurls like a beautiful, infinite bloom. Scroll down to see the white menu! 👇</p>
+    </section>
+
+    <section id="nebulae" class="page-section">
+        <h2>Nebulae Blooms</h2>
+        <p>Explore the vibrant nurseries of space, where stars are born from petals of cosmic dust.</p>
+    </section>
+
+    <section id="galaxies" class="page-section">
+        <h2>Galactic Pollen</h2>
+        <p>The vast spirals of galaxies, each one a scattering of radiant, life-giving pollen across the void.</p>
+    </section>
+
+    <section id="stardust" class="page-section">
+        <h2>Stardust Seeds</h2>
+        <p>We are all made of stardust—the seeds that were sown billions of years ago, now blossoming on a pale blue dot.</p>
+    </section>
+    
+    <section id="contact" class="page-section">
+        <h2>Contact</h2>
+        <p>Connect with the celestial gardener.</p>
+    </section>
+
+    <script>
+        const nav = document.getElementById('mainNav');
+        const scrollThreshold = 50; 
+
+        function handleScroll() {
+            if (window.scrollY > scrollThreshold) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        }
+
+        window.addEventListener('scroll', handleScroll);
+        handleScroll();
+    </script>
+</body>
+</html>
